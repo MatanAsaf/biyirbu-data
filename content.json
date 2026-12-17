@@ -1,0 +1,45 @@
+{
+ "updatedAt": "",
+ "settings": {
+  "contactEmail": "matan.asaf@gmail.com",
+  "appTitle": "ב-י ירבו ימיך"
+ },
+ "menu": {
+  "title": "תפריט",
+  "homeLabel": "ראשי",
+  "contactLabel": "צור קשר",
+  "subscribeLabel": "הרשמה לערוץ",
+  "style": {"font": "Heebo", "bg": "#1b1f2a", "titleColor": "#f5c542", "titleSize": 20, "textColor": "#ffffff", "textSize": 17, "buttonBg": "#00000088", "buttonColor": "#ffffff", "buttonSize": 26}
+ },
+ "sections": [
+  {
+   "id": "header", "enabled": true, "image": "media/header.png",
+   "style": {"font": "Heebo", "bg": "#1b1f2a", "titleColor": "#ffffff", "titleSize": 18, "textColor": "#ffffff", "textSize": 14, "buttonBg": "#00000088", "buttonColor": "#ffffff", "buttonSize": 24}
+  },
+  {
+   "id": "stats", "enabled": true, "title": "",
+   "labels": {"subscribers": "מנויים", "views": "צפיות", "videos": "סרטונים"},
+   "subscribeText": "הרשמה לערוץ",
+   "style": {"font": "Heebo", "bg": "#000000", "titleColor": "#ff2a2a", "titleSize": 16, "textColor": "#ff2a2a", "textSize": 14, "buttonBg": "#ff0000", "buttonColor": "#ffffff", "buttonSize": 14}
+  },
+  {
+   "id": "authors", "enabled": true, "title": "",
+   "cardLinkText": "לצפייה בכל הפלייליסט ›",
+   "style": {"font": "Heebo", "bg": "#f4f4f6", "titleColor": "#1b1f2a", "titleSize": 18, "textColor": "#333333", "textSize": 14, "buttonBg": "#c4302b", "buttonColor": "#ffffff", "buttonSize": 13}
+  },
+  {
+   "id": "contact", "enabled": true, "title": "צור קשר",
+   "text": "נשמח לשמוע מכם: שאלות, הערות והצעות.",
+   "buttonText": "שליחה",
+   "style": {"font": "Heebo", "bg": "#ffffff", "titleColor": "#1b1f2a", "titleSize": 20, "textColor": "#333333", "textSize": 15, "buttonBg": "#1b1f2a", "buttonColor": "#ffffff", "buttonSize": 16}
+  },
+  {
+   "id": "footer", "enabled": true, "image": "media/footer.png",
+   "style": {"font": "Heebo", "bg": "#000000", "titleColor": "#ffffff", "titleSize": 14, "textColor": "#ffffff", "textSize": 12, "buttonBg": "#000000", "buttonColor": "#ffffff", "buttonSize": 12}
+  }
+ ],
+ "playlistScreen": {
+  "emptyText": "הסרטונים של פלייליסט זה עדיין לא סונכרנו.",
+  "style": {"font": "Heebo", "bg": "#ffffff", "titleColor": "#1b1f2a", "titleSize": 18, "textColor": "#333333", "textSize": 14, "buttonBg": "#c4302b", "buttonColor": "#ffffff", "buttonSize": 13}
+ }
+}

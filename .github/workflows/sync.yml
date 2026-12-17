@@ -1,0 +1,33 @@
+name: YouTube sync
+# Manual only: "סנכרן עכשיו" in the admin app, or Actions → YouTube sync → Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync channel, statistics, playlists and videos
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+        run: python scripts/sync_youtube.py youtube.json
+      - name: Commit
+        run: |
+          git config user.name "youtube-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add youtube.json
+          git diff --cached --quiet || git commit -m "YouTube sync"
+          git pull --rebase
+          git push
